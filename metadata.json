@@ -1,0 +1,6 @@
+{
+  "name": "TWRSTOREE — Contemporary Indian Fashion",
+  "description": "Luxury minimalist fashion and clothing storefront for TWRSTOREE with live inventory, checkout, order tracking, and an authorized admin dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
